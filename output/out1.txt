@@ -1,5 +1,5 @@
 Enter Student Details --
-Enter Student Name--Janvi Gurnani
+Enter Student Name--Reshu Mahawar
 Enter Student Marks --
 C Programming (0-100) --85
 Computer Fundamentals (0-100) --78
