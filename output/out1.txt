@@ -6,7 +6,7 @@ Computer Fundamentals (0-100) --78
 Operating System (0-100) --90
 
 Student Details Are--
-Student Name--Janvi Gurnani
+Student Name--Reshu Mahawar
 C Programming--85.00
 Computer Fundamentals--78.00
 Operating System--90.00
