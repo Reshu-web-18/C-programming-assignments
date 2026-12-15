@@ -1,4 +1,5 @@
 # C-programming-assignments
+https://reshu-web-18.github.io/C-programming-assignments/
 # 💻 C Programming Assignments
 
 > 📚 **A browser-based collection of 20 C programming exercises** by Reshu Mahawar, BCA Semester 1, Dezyne École College.
